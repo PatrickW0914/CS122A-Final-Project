@@ -1,0 +1,8 @@
+cat > .gitignore << 'EOF'
+build/
+.vscode/
+*.uf2
+*.elf
+*.bin
+*.hex
+EOF
